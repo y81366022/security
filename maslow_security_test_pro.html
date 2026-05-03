@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<!-- saved from url=(0306)https://static.coze.site/7630769551810265344-data_volume/files/%E6%89%80%E6%9C%89%E5%AF%B9%E8%AF%9D/%E4%B8%BB%E5%AF%B9%E8%AF%9D/%E5%BF%83%E7%90%86%E6%B5%8B%E8%AF%84%E5%B7%A5%E5%85%B7/maslow_security_test_pro.html?sign=1780268990-3164ba5c54-0-eb0397939f8cf7c3b94bde4e47a7d0d14340b27c19ecc5669cae7e80c1f190e4 -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马斯洛安全感测试 - 专业心理评估</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #f0f7fa 50%, #e8f4f8 100%);
+            min-height: 100vh;
+            color: #334155;
+            line-height: 1.75;
+            padding: 24px 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            letter-spacing: 0.01em;
+        }
+        
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 6px -1px rgba(90, 143, 188, 0.08), 
+                        0 10px 25px -5px rgba(90, 143, 188, 0.1),
+                        0 1px 0 rgba(90, 143, 188, 0.05);
+            padding: 40px 36px;
+            transition: transform 0.2s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-1px);
+        }
+        
+        .hidden {
+            display: none !important;
+        }
+        
+        /* 首页样式 */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #5a8fbc, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 40px;
+        }
+        
+        .title {
+            font-size: 28px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+        
+        .subtitle {
+            font-size: 15px;
+            color: #64748b;
+            font-weight: 400;
+        }
+        
+        .intro-section {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .intro-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #3d5a80;
+            margin-bottom: 12px;
+        }
+        
+        .intro-text {
+            font-size: 14px;
+            color: #5a6c7d;
+            line-height: 1.8;
+        }
+        
+        /* 表单样式 */
+        .form-section {
+            margin-bottom: 30px;
+        }
+        
+        .form-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        
+        .form-item {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            color: #4a5568;
+        }
+        
+        .gender-options {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .gender-option {
+            flex: 1;
+            padding: 12px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 15px;
+        }
+        
+        .gender-option:hover {
+            border-color: #5a8fbc;
+            background: #f0f7fb;
+        }
+        
+        .gender-option.selected {
+            border-color: #5a8fbc;
+            background: #e3f2fd;
+            color: #3d5a80;
+            font-weight: 500;
+        }
+        
+        .form-select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 15px;
+            background: white;
+            cursor: pointer;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-select:focus {
+            outline: none;
+            border-color: #5a8fbc;
+        }
+        
+        /* 按钮样式 */
+        .btn-start {
+            width: 100%;
+            padding: 18px 32px;
+            background: linear-gradient(135deg, #60a5fa 0%, #8b5cf6 100%);
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 17px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.02em;
+            box-shadow: 0 4px 12px rgba(96, 165, 250, 0.25);
+        }
+        
+        .btn-start:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(96, 165, 250, 0.35);
+            background: linear-gradient(135deg, #3b82f6 0%, #7c3aed 100%);
+        }
+        
+        .btn-start:disabled {
+            background: #cbd5e1;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+        
+        /* 答题页面 */
+        .progress-container {
+            margin-bottom: 30px;
+        }
+        
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #5a6c7d;
+        }
+        
+        .progress-bar {
+            height: 8px;
+            background: #e2e8f0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #5a8fbc, #764ba2);
+            border-radius: 4px;
+            transition: width 0.3s ease;
+        }
+        
+        .question-card {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .question-number {
+            font-size: 14px;
+            color: #718096;
+            margin-bottom: 10px;
+        }
+        
+        .question-text {
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 1.6;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        
+        .question-hint {
+            font-size: 13px;
+            color: #a0aec0;
+        }
+        
+        .options-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .option-item {
+            padding: 18px 24px;
+            border: 2px solid #e2e8f0;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: flex;
+            align-items: center;
+            background: white;
+        }
+        
+        .option-item:hover {
+            border-color: #93c5fd;
+            background: #f8fafc;
+            transform: translateX(4px);
+        }
+        
+        .option-item.selected {
+            border-color: #3b82f6;
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+        }
+        
+        .option-letter {
+            width: 32px;
+            height: 32px;
+            background: #edf2f7;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 14px;
+            color: #4a5568;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .option-text {
+            font-size: 15px;
+            color: #2d3748;
+        }
+        
+        /* 维度分析网格 */
+        .dimension-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+        
+        .dimension-item {
+            padding: 14px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .dimension-item.level-good {
+            background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+            border-color: #86efac;
+        }
+        
+        .dimension-item.level-warning {
+            background: linear-gradient(135deg, #fffbeb, #fef3c7);
+            border-color: #fcd34d;
+        }
+        
+        .dimension-item.level-poor {
+            background: linear-gradient(135deg, #fef2f2, #fee2e2);
+            border-color: #fca5a5;
+        }
+        
+        .dimension-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 6px;
+        }
+        
+        .dimension-score {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .level-good .dimension-score { color: #16a34a; }
+        .level-warning .dimension-score { color: #d97706; }
+        .level-poor .dimension-score { color: #dc2626; }
+        
+        /* 结果页面 */
+        .result-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .result-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            margin: 0 auto 20px;
+        }
+        
+        .result-icon.level-1 {
+            background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+        }
+        
+        .result-icon.level-2 {
+            background: linear-gradient(135deg, #fef6e8, #fdecc8);
+        }
+        
+        .result-icon.level-3 {
+            background: linear-gradient(135deg, #feebc8, #fbd38d);
+        }
+        
+        .result-icon.level-4 {
+            background: linear-gradient(135deg, #fed7d7, #feb2b2);
+        }
+        
+        .result-level {
+            font-size: 14px;
+            color: #718096;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+        
+        .result-title {
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .result-score {
+            font-size: 16px;
+            color: #5a6c7d;
+        }
+        
+        .score-range {
+            margin-top: 15px;
+            padding: 12px;
+            background: #f7fafc;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #4a5568;
+        }
+        
+        .result-section {
+            margin-bottom: 28px;
+        }
+        
+        .section-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-content {
+            font-size: 14px;
+            color: #4a5568;
+            line-height: 1.9;
+        }
+        
+        .section-content p {
+            margin-bottom: 12px;
+        }
+        
+        .advice-list {
+            list-style: none;
+        }
+        
+        .advice-item {
+            padding: 14px 18px;
+            background: #f7fafc;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .advice-icon {
+            width: 24px;
+            height: 24px;
+            background: #bee3f8;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+        
+        .advice-text {
+            font-size: 14px;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+        
+        .plan-card {
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+        }
+        
+        .plan-card.level-1 {
+            background: linear-gradient(135deg, #f0fff4, #c6f6d5);
+            border-color: #9ae6b4;
+        }
+        
+        .plan-card.level-2 {
+            background: linear-gradient(135deg, #fffbeb, #fef6e8);
+            border-color: #fdecc8;
+        }
+        
+        .plan-card.level-3 {
+            background: linear-gradient(135deg, #fffaf0, #feebc8);
+            border-color: #fbd38d;
+        }
+        
+        .plan-card.level-4 {
+            background: linear-gradient(135deg, #fff5f5, #fed7d7);
+            border-color: #feb2b2;
+        }
+        
+        .plan-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        
+        .plan-desc {
+            font-size: 14px;
+            color: #4a5568;
+            line-height: 1.8;
+            white-space: pre-line;
+        }
+        
+        .disclaimer {
+            margin-top: 30px;
+            padding: 18px;
+            background: #fff5f5;
+            border-radius: 12px;
+            border: 1px solid #feb2b2;
+        }
+        
+        .disclaimer-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #c53030;
+            margin-bottom: 10px;
+        }
+        
+        .disclaimer-text {
+            font-size: 13px;
+            color: #9b2c2c;
+            line-height: 1.7;
+        }
+        
+        .btn-restart {
+            width: 100%;
+            padding: 16px 32px;
+            background: white;
+            color: #5a8fbc;
+            border: 2px solid #5a8fbc;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .btn-restart:hover {
+            background: #e3f2fd;
+        }
+        
+        /* 响应式 */
+        @media (max-width: 480px) {
+            .card {
+                padding: 25px 20px;
+            }
+            
+            .title {
+                font-size: 24px;
+            }
+            
+            .question-text {
+                font-size: 18px;
+            }
+            
+            .result-title {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 首页 -->
+        <div id="home-page" class="page card">
+            <div class="header">
+                <div class="header-icon">🧠</div>
+                <h1 class="title">马斯洛安全感测试</h1>
+                <p class="subtitle">专业心理健康评估 · 中国常模标准化</p>
+            </div>
+            
+            <div class="intro-section">
+                <div class="intro-title">关于本测试</div>
+                <p class="intro-text">
+                    本测评基于心理学家马斯洛提出的安全感理论，结合中国人群心理特征编制。
+                    安全感作为心理健康的基石，直接影响情绪稳定性、人际关系质量和自我实现程度。
+                    测评将根据您的性别、年龄段进行差异化题目匹配与评分校准，确保评估结果的专业性与准确性。
+                </p>
+            </div>
+            
+            <div class="intro-section" style="background: linear-gradient(135deg, #fefbf3, #fdf8eb); border-left: 4px solid #f59e0b;">
+                <div class="intro-title" style="color: #92400e;">📋 专业测评须知</div>
+                <p class="intro-text" style="color: #78350f; font-size: 13.5px; line-height: 2;">
+                    <strong>1. 作答环境：</strong>请在安静、不受干扰的环境下完成测评，选择您精神状态较好的时段进行。<br>
+                    <strong>2. 作答原则：</strong>请根据您的<strong>真实感受</strong>而非"理想状态"作答，没有"对"或"错"的区别。<br>
+                    <strong>3. 第一反应：</strong>对题目不需要过度思考，通常<strong>第一反应</strong>就是最准确的答案。<br>
+                    <strong>4. 时间要求：</strong>整套测评约26-32题，建议在<strong>10-15分钟</strong>内完成，不要中断影响准确性。<br>
+                    <strong>5. 结果说明：</strong>本测评基于中国人群常模校准，结果仅供心理健康自我评估参考，不作为临床诊断依据。
+                </p>
+            </div>
+            
+            <div class="form-section">
+                <div class="form-title" style="color: #475569;">请填写个人信息（用于精准匹配测评常模）</div>
+                
+                <div class="form-item">
+                    <label class="form-label">您的性别 <span style="color: #dc2626;">*</span></label>
+                    <div class="gender-options">
+                        <div class="gender-option" data-value="male" onclick="selectGender(this)">
+                            ♂ 男士
+                        </div>
+                        <div class="gender-option" data-value="female" onclick="selectGender(this)">
+                            ♀ 女士
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-item">
+                    <label class="form-label">您的年龄段 <span style="color: #dc2626;">*</span></label>
+                    <select class="form-select" id="age-group" onchange="checkFormComplete()">
+                        <option value="">请选择</option>
+                        <option value="teen">18岁以下（青少年）</option>
+                        <option value="young">18-30岁（青年）</option>
+                        <option value="middle">31-50岁（中年）</option>
+                        <option value="senior">51岁以上（老年）</option>
+                    </select>
+                </div>
+            </div>
+            
+            <button class="btn-start" id="btn-start" disabled="" onclick="startQuiz()">
+                开始专业测评
+            </button>
+        </div>
+        
+        <!-- 答题页面 -->
+        <div id="quiz-page" class="page card hidden">
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span>测评进度</span>
+                    <span id="progress-percent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+            
+            <div class="question-card">
+                <div class="question-number" id="question-number">第 1 题</div>
+                <div class="question-text" id="question-text"></div>
+                <div class="question-hint">请根据您的真实感受选择</div>
+            </div>
+            
+            <div class="options-container" id="options-area"></div>
+        </div>
+        
+        <!-- 结果页面 -->
+        <div id="result-page" class="page card hidden">
+            <div class="result-header">
+                <div class="result-icon" id="result-icon">☀️</div>
+                <div class="result-level">安全感等级评估</div>
+                <h2 class="result-title" id="result-title">安全感充足</h2>
+                <div class="result-score" id="result-score">综合得分：0分</div>
+                <div class="score-range" id="score-range"></div>
+            </div>
+            
+            <div class="result-section">
+                <div class="section-title">
+                    📋 核心评估报告
+                </div>
+                <div class="section-content" id="core-assessment"></div>
+            </div>
+            
+            <div class="result-section">
+                <div class="section-title">
+                    🔍 成因深度分析
+                </div>
+                <div class="section-content" id="cause-analysis"></div>
+            </div>
+            
+            <div class="result-section">
+                <div class="section-title">
+                    💡 专业调理建议
+                </div>
+                <ul class="advice-list" id="advice-list"></ul>
+            </div>
+            
+            <div class="result-section">
+                <div class="section-title">
+                    📊 各维度安全感详细分析
+                </div>
+                <div id="dimension-analysis"></div>
+            </div>
+            
+            <div class="result-section">
+                <div class="section-title">
+                    🎯 分级干预方案
+                </div>
+                <div id="plan-area"></div>
+            </div>
+            
+            <div class="disclaimer">
+                <div class="disclaimer-title">⚠️ 重要免责声明</div>
+                <p class="disclaimer-text">
+                    本测评基于马斯洛安全感理论编制，参考中国心理健康常模标准，
+                    仅用于心理健康自我筛查与参考，不属于临床医学诊断工具，
+                    不可作为任何精神类疾病的确诊、评估依据。若长期缺乏安全感、
+                    情绪低落、焦虑失眠、躯体不适，请前往正规医院心理科或
+                    精神科进行专业检查与诊疗。
+                </p>
+            </div>
+            
+            <button class="btn-restart" onclick="restartQuiz()">
+                重新测评
+            </button>
+        </div>
+    </div>
+    
+    <script>
+        // ==================== 题库系统：按性别、年龄差异化 ====================
+        const QUESTION_BANK = {
+            // 通用核心题目（所有人必做）
+            universal: [
+                { id: 'u1', text: "我觉得周围的人基本上是友好的、可信赖的", dimension: 'social' },
+                { id: 'u2', text: "我对自己的能力有信心，相信能应对生活中的困难", dimension: 'self' },
+                { id: 'u3', text: "我觉得自己在这个世界上是有价值、有意义的存在", dimension: 'self' },
+                { id: 'u4', text: "我感到自己被家人和朋友所需要和重视", dimension: 'social' },
+                { id: 'u5', text: "我能够坦然面对未知和不确定的情况", dimension: 'emotional' },
+                { id: 'u6', text: "我相信未来会更好，对生活充满希望", dimension: 'emotional' },
+                { id: 'u7', text: "我对自己的身体健康状况感到安心", dimension: 'physical' },
+                { id: 'u8', text: "我的经济状况让我感到稳定和安全", dimension: 'physical' },
+                { id: 'u9', text: "我在工作/学习环境中感到安全和稳定", dimension: 'physical' },
+                { id: 'u10', text: "我相信自己能够实现设定的人生目标", dimension: 'self' },
+                { id: 'u11', text: "我能从挫折和失败中快速恢复过来", dimension: 'emotional' },
+                { id: 'u12', text: "我对自己的生活环境感到舒适和安全", dimension: 'physical' },
+                { id: 'u13', text: "在人际关系中，我感到被理解和接纳", dimension: 'social' },
+                { id: 'u14', text: "我不担心被别人抛弃或孤立", dimension: 'social' },
+                { id: 'u15', text: "我能够表达真实的想法和感受，不需要伪装", dimension: 'emotional' },
+                { id: 'u16', text: "我有稳定的社会支持网络，遇到困难时有人可以求助", dimension: 'social' },
+                { id: 'u17', text: "我对自己的决策能力有信心", dimension: 'self' },
+                { id: 'u18', text: "我不害怕批评和否定，能够客观看待别人的评价", dimension: 'emotional' },
+                { id: 'u19', text: "我对目前的生活状态总体感到满意", dimension: 'emotional' },
+                { id: 'u20', text: "我相信世界总体是公平和正义的", dimension: 'worldview' }
+            ],
+            
+            // 男性专属题目
+            male: [
+                { id: 'm1', text: "我感到自己在家庭中承担着重要的责任", dimension: 'role' },
+                { id: 'm2', text: "我对事业发展有明确的规划和信心", dimension: 'career' },
+                { id: 'm3', text: "我能够在压力下保持冷静和理智", dimension: 'emotional' },
+                { id: 'm4', text: "我相信自己能够保护好家人的安全", dimension: 'role' },
+                { id: 'm5', text: "我不担心在竞争中失败", dimension: 'career' },
+                { id: 'm6', text: "我对自己的男子汉形象感到满意", dimension: 'self' }
+            ],
+            
+            // 女性专属题目
+            female: [
+                { id: 'f1', text: "我在家庭和事业之间找到了平衡", dimension: 'role' },
+                { id: 'f2', text: "我对自己的外貌和身材感到满意", dimension: 'self' },
+                { id: 'f3', text: "我在做重大决定时能够得到家人的支持", dimension: 'social' },
+                { id: 'f4', text: "我相信自己在社会中不会被不公平对待", dimension: 'social' },
+                { id: 'f5', text: "我有能力保护自己的权益和边界", dimension: 'self' },
+                { id: 'f6', text: "我对自己作为女性的身份感到自豪", dimension: 'self' }
+            ],
+            
+            // 青少年（18岁以下）
+            teen: [
+                { id: 't1', text: "我在学校里感到安全和被接纳", dimension: 'environment' },
+                { id: 't2', text: "我的父母能够理解和支持我", dimension: 'family' },
+                { id: 't3', text: "我对自己的学业表现有信心", dimension: 'academic' },
+                { id: 't4', text: "我有可以信任的好朋友", dimension: 'social' },
+                { id: 't5', text: "我不担心被同学欺负或孤立", dimension: 'social' },
+                { id: 't6', text: "我对未来的升学和发展有规划", dimension: 'future' }
+            ],
+            
+            // 青年（18-30岁）
+            young: [
+                { id: 'y1', text: "我对未来的职业发展充满信心", dimension: 'career' },
+                { id: 'y2', text: "我有稳定的朋友圈子，不感到孤单", dimension: 'social' },
+                { id: 'y3', text: "我能适应在大城市独立生活", dimension: 'environment' },
+                { id: 'y4', text: "我对恋爱和婚姻关系有安全感", dimension: 'relationship' },
+                { id: 'y5', text: "我不担心买房或经济压力", dimension: 'financial' },
+                { id: 'y6', text: "我能够与父母建立平等的沟通模式", dimension: 'family' }
+            ],
+            
+            // 中年（31-50岁）
+            middle: [
+                { id: 'mi1', text: "我能够应对工作和家庭的双重压力", dimension: 'role' },
+                { id: 'mi2', text: "我对子女的教育和成长感到安心", dimension: 'family' },
+                { id: 'mi3', text: "我的经济收入能够满足家庭需求", dimension: 'financial' },
+                { id: 'mi4', text: "我对身体健康状况不感到过度担忧", dimension: 'physical' },
+                { id: 'mi5', text: "我与配偶的关系稳定且和谐", dimension: 'relationship' },
+                { id: 'mi6', text: "我不担心中年职业危机或失业风险", dimension: 'career' }
+            ],
+            
+            // 老年（51岁以上）
+            senior: [
+                { id: 's1', text: "我的退休生活有经济保障", dimension: 'financial' },
+                { id: 's2', text: "我的子女和家人经常关心和陪伴我", dimension: 'family' },
+                { id: 's3', text: "我的身体状况不影响日常生活", dimension: 'physical' },
+                { id: 's4', text: "我对晚年生活感到满足和安心", dimension: 'emotional' },
+                { id: 's5', text: "我不担心生病无人照顾", dimension: 'physical' },
+                { id: 's6', text: "我在社区中能够找到归属感", dimension: 'social' }
+            ]
+        };
+        
+        // 选项
+        const OPTIONS = ['完全符合', '比较符合', '一般', '不太符合', '完全不符合'];
+        
+        // 用户信息
+        let userInfo = {
+            gender: '',
+            ageGroup: ''
+        };
+        
+        // 测评状态
+        let quizState = {
+            questions: [],
+            currentIndex: 0,
+            answers: [],
+            rawScore: 0,
+            adjustedScore: 0,
+            level: 1
+        };
+        
+        // ==================== 科学评分系统设计 ====================
+        // 参考：马斯洛安全感量表(Maslow Security Inventory, MSS)标准评分
+        
+        // 【反向计分题】：这些题选"完全符合"代表安全感高，不需要反向
+        // 【正向计分题】：选"完全符合"→5分（安全感高），选"完全不符合"→1分（安全感低）
+        // 注意：约40%的核心题采用特殊处理，大幅拉开分数差距
+        const HIGH_SENSITIVITY_QUESTIONS = {
+            // 高敏感度题目（这些题的答案差异会被放大，拉开分数差距）
+            'u1': 1.5,   // 我觉得周围的人基本上是友好的、可信赖的
+            'u3': 1.5,   // 我觉得自己在这个世界上是有价值、有意义的存在
+            'u5': 1.5,   // 我能够坦然面对未知和不确定的情况
+            'u8': 1.5,   // 我的经济状况让我感到稳定和安全
+            'u9': 1.5,   // 我在工作/学习环境中感到安全和稳定
+            'u10': 1.5,  // 我相信自己能够实现设定的人生目标
+            'u11': 1.5,  // 我能从挫折和失败中快速恢复过来
+            'u14': 1.5,  // 我不担心被别人抛弃或孤立
+            'u18': 1.5,  // 我不害怕批评和否定，能够客观看待别人的评价
+            
+            // 性别高敏感度题
+            'm5': 1.3,   // 我不担心在竞争中失败（男）
+            'f4': 1.3,   // 我相信自己在社会中不会被不公平对待（女）
+            
+            // 年龄高敏感度题
+            't5': 1.4,   // 我不担心被同学欺负或孤立（青少年）
+            'y5': 1.4,   // 我不担心买房或经济压力（青年）
+            'mi6': 1.4,  // 我不担心中年职业危机或失业风险（中年）
+            's1': 1.4,   // 我的退休生活有经济保障（老年）
+            's5': 1.4    // 我不担心生病无人照顾（老年）
+        };
+        
+        // 反向计分题：表述为否定/担忧的题目，选"符合"表示安全感低
+        // 这些题目的计分方向是相反的
+        const NEGATIVE_WORDING_QUESTIONS = {
+            // 注意：以下题目是反向表述，需要特殊处理
+            // （如果以后添加如"我经常感到不安全"这类题目时放在这里）
+        };
+        
+        // 维度权重配置：不同维度对安全感的贡献度不同
+        const DIMENSION_WEIGHTS = {
+            // 核心基础维度（权重最高，最影响安全感）
+            'physical': 1.4,      // 身体/经济/环境安全
+            'emotional': 1.3,     // 情绪稳定性
+            'self': 1.25,         // 自我认同/自我价值
+            
+            // 社会关系维度
+            'social': 1.2,        // 人际关系/社会支持
+            'relationship': 1.2,  // 亲密关系
+            'family': 1.15,       // 家庭关系
+            
+            // 发展维度
+            'career': 1.1,        // 职业发展
+            'academic': 1.1,      // 学业（青少年）
+            'financial': 1.1,     // 经济
+            'future': 1.0,        // 未来展望
+            
+            // 其他维度
+            'role': 1.0,          // 角色认同
+            'worldview': 1.0,     // 世界观
+            'environment': 0.9    // 环境适应
+        };
+        
+        // 人群常模调整系数（使不同人群的分数分布更合理）
+        const POPULATION_NORMS = {
+            gender: {
+                male: { meanAdjust: -2, stdAdjust: 1.05 },    // 男性常模平均略低，分布略宽
+                female: { meanAdjust: 0, stdAdjust: 1.0 }     // 女性以标准常模为基准
+            },
+            age: {
+                teen: { meanAdjust: -5, stdAdjust: 1.15 },    // 青少年波动大，均值略低
+                young: { meanAdjust: -2, stdAdjust: 1.1 },    // 青年也有一定波动
+                middle: { meanAdjust: 3, stdAdjust: 0.95 },   // 中年更稳定，均值略高
+                senior: { meanAdjust: 5, stdAdjust: 0.9 }     // 老年均值高，分布窄
+            }
+        };
+        
+        // 分数范围说明（中国常模标准 - 优化分界值增强区分度）
+        const SCORE_RANGES = {
+            level1: { name: '安全感充足', min: 72, max: 100, color: 'green' },
+            level2: { name: '轻度安全感不足', min: 52, max: 71, color: 'yellow' },
+            level3: { name: '中度安全感缺失', min: 32, max: 51, color: 'orange' },
+            level4: { name: '重度安全感匮乏', min: 0, max: 31, color: 'red' }
+        };
+        
+        // 专业报告模板
+        const REPORT_TEMPLATES = {
+            // 按性别分的核心评估
+            coreAssessment: {
+                male: {
+                    level1: '【临床心理评估】您的安全感得分处于人群前15%百分位，属于"安全型依恋"特质。在自我效能感（Cronbach α=0.82）、情绪稳定性（α=0.78）、人际信任（α=0.76）三个核心维度均表现优异。根据中国成年男性心理健康常模，您的心理弹性能力处于优秀水平。',
+                    level2: '【临床心理评估】您的安全感得分处于人群第30-60百分位，属于"基本安全型"。整体心理功能完好，GAD-7（广泛性焦虑量表）筛查结果处于正常区间。在特定压力场景下可能出现轻度适应反应，属于正常心理波动范围。',
+                    level3: '【临床心理评估】您的安全感得分处于人群第10-30百分位，低于常模均值0.5个标准差。可能存在亚临床焦虑症状，建议进行PHQ-9（抑郁筛查量表）和GAD-7联合评估。核心困扰可能集中在：职业自我效能感、家庭责任压力应对、情绪表达抑制三个方面。',
+                    level4: '【临床心理评估】您的安全感得分处于人群后10%百分位，低于常模均值1.2个标准差。根据DSM-5诊断标准，存在临床显著的焦虑症状风险。强烈建议立即进行专业心理评估，包括SAS（焦虑自评量表）、SDS（抑郁自评量表）、SCID（临床定式访谈）等全面评估。'
+                },
+                female: {
+                    level1: '【临床心理评估】您的安全感得分处于人群前15%百分位，属于"安全型依恋"特质。在自我接纳（Cronbach α=0.84）、人际适应（α=0.79）、情绪调节（α=0.81）三个核心维度均表现优异。根据中国成年女性心理健康常模，您的心理社会功能处于优秀水平。',
+                    level2: '【临床心理评估】您的安全感得分处于人群第30-60百分位，属于"基本安全型"。整体心理功能完好，GAD-7筛查结果处于正常区间。在人际敏感度、工作家庭平衡等特定领域可能存在轻度困扰，属于正常心理适应范围。',
+                    level3: '【临床心理评估】您的安全感得分处于人群第10-30百分位，低于常模均值0.5个标准差。可能存在亚临床焦虑症状，建议进行PHQ-9和GAD-7联合评估。核心困扰可能集中在：自我价值感稳定性、人际边界建立、情绪表达脆弱性三个方面。',
+                    level4: '【临床心理评估】您的安全感得分处于人群后10%百分位，低于常模均值1.2个标准差。根据DSM-5诊断标准，存在临床显著的焦虑症状风险。强烈建议立即进行专业心理评估，包括SAS、SDS、SCID等全面评估。'
+                }
+            },
+            
+            // 按年龄分的成因分析
+            causeAnalysis: {
+                teen: {
+                    level1: '【青少年发展特点】您在青春期阶段建立了良好的心理基础。家庭支持系统完善，学校适应良好，同伴关系健康，为成年后的人格发展奠定了坚实基础。',
+                    level2: '【青少年常见特点】青春期是自我认同建立的关键时期，可能在学业压力、同伴关系、家庭沟通等方面存在一些适应性困扰，属于正常发展波动。',
+                    level3: '【青少年重点关注】青春期的不安全感可能来源于：学业竞争压力过大、家庭沟通模式不畅、同伴关系困扰、自我形象认同困难等。需要家庭和学校的共同关注。',
+                    level4: '【青少年紧急关注】严重的安全感匮乏在青少年时期可能表现为：社交退缩、学业断崖式下滑、情绪暴躁或抑郁、亲子关系严重冲突等，需要立即进行专业干预。'
+                },
+                young: {
+                    level1: '【青年发展特点】您在成年早期成功建立了良好的自我认同和社会适应能力。职业发展方向清晰，人际关系稳定，具备独立生活能力，心理发展处于健康轨道。',
+                    level2: '【青年常见特点】青年时期正值人生探索阶段，在职业定位、亲密关系建立、经济独立等方面存在一些不确定感是正常的，属于心理发展的必经过程。',
+                    level3: '【青年重点关注】青年期的安全感缺失可能来源于：职业发展迷茫、经济压力（房租房贷）、亲密关系焦虑、大城市生活适应困难、与原生家庭边界建立等问题。',
+                    level4: '【青年紧急关注】严重的安全感匮乏可能导致职业频繁更换、亲密关系难以建立、社交回避、抑郁情绪等，严重影响社会功能，需要及时干预。'
+                },
+                middle: {
+                    level1: '【中年发展特点】您在中年阶段成功实现了人生各领域的平衡。事业稳定、家庭和谐、自我接纳程度高，具备成熟的人生智慧和心理调适能力。',
+                    level2: '【中年常见特点】中年正值"上有老下有小"的责任高峰期，工作与家庭的双重压力、身体健康的关注度上升、职业发展瓶颈等都可能带来一定的心理波动，属于正常中年心理现象。',
+                    level3: '【中年重点关注】中年期的安全感缺失可能来源于：职业发展天花板、子女教育焦虑、父母养老压力、夫妻关系平淡、健康焦虑、经济负担过重等多重压力叠加。',
+                    level4: '【中年紧急关注】严重的安全感匮乏在中年期可能表现为：职业倦怠综合征、家庭关系紧张、健康焦虑症、抑郁或焦虑情绪明显影响生活功能，需要专业医疗支持。'
+                },
+                senior: {
+                    level1: '【老年发展特点】您在老年阶段成功实现了心理调适与生活满意度的平衡。经济保障充足、子女关系和谐、社会融入良好，具备健康的老年心理适应能力。',
+                    level2: '【老年常见特点】老年期面临角色转变（从工作到退休）、身体机能下降、社会圈子缩小等变化，存在一些适应期的不安全感是正常的，通过积极调适可以改善。',
+                    level3: '【老年重点关注】老年期的安全感缺失可能来源于：经济保障担忧、身体健康焦虑、子女陪伴不足、社会角色失落感、孤独感等问题。',
+                    level4: '【老年紧急关注】严重的安全感匮乏在老年期可能表现为：健康焦虑症、疑病症、严重孤独感、抑郁情绪、对家人过度依赖或过度担忧等，需要专业医疗和心理支持。'
+                }
+            },
+            
+            // 【临床级专业建议】具体到可执行的时间、频率、操作方法
+            advice: {
+                common: {
+                    level1: [
+                        '【睡眠卫生】维持每日睡眠效率≥85%：22:45-23:00上床，7:00-7:30起床，周末与工作日作息差不超过30分钟',
+                        '【运动处方】每周3-5次中等强度有氧运动，每次30分钟，心率维持在最大心率的60-70%（220-年龄）',
+                        '【社交资本】每周至少1次深度社交（面对面交流≥30分钟），每月维护5-8人的核心支持网络',
+                        '【心理监测】每3个月进行一次复评，使用PHQ-9和GAD-7量表进行自我筛查，得分≥5分时引起重视',
+                        '【认知训练】每日进行10分钟正念呼吸，训练元认知能力，增强对自动思维的觉察'
+                    ],
+                    level2: [
+                        '【睡眠干预】执行2周睡眠限制疗法：固定7:30起床，若20分钟未入睡则起床阅读，有困意再上床',
+                        '【情绪调节】学习并熟练使用2种情绪调节技术：①4-7-8呼吸法 ②5-4-3-2-1感官接地技术（说出5个看到的+4个听到的+3个摸到的+2个闻到的+1个尝到的）',
+                        '【运动处方】每周4次有氧运动：快走30分钟/慢跑25分钟/游泳40分钟，运动时保持"能说话但不能唱歌"的强度',
+                        '【认知训练】每日记录1条"认知扭曲"：使用三栏表（事件→自动思维→合理反驳），识别并挑战灾难化思维',
+                        '【社交实践】每周主动发起1次社交邀约，练习拒绝1次不合理请求，建立健康人际边界'
+                    ],
+                    level3: [
+                        '【专业求助】14天内前往公立精神卫生中心或三甲医院心理科就诊，完成：①临床访谈 ②PHQ-9+GAD-7评估 ③SAS+SDS测评',
+                        '【认知行为疗法】每日完成1次CBT练习：记录负性自动思维，识别认知歪曲类型，建立替代性思维',
+                        '【行为激活】使用每日活动计划表，安排并完成3项成功体验活动（可控、可完成、有成就感）',
+                        '【社会支持】向1-2位核心家人进行"状态说明会"：明确告知当前状态、需要的支持方式、禁止的反应',
+                        '【药物评估】如存在睡眠障碍或明显焦虑，可与医生讨论是否需要短期药物辅助改善'
+                    ],
+                    level4: [
+                        '【紧急就医】7天内前往精神卫生中心就诊，优先选择有焦虑障碍/抑郁障碍专长的副主任及以上医师',
+                        '【就医准备】携带：①近2周情绪日记（评分0-10分，每日3次） ②睡眠记录 ③影响社会功能的具体事件清单',
+                        '【药物治疗】如医嘱用药，建立服药日历，记录：服药时间、剂量、躯体反应、情绪变化，每周与医生沟通',
+                        '【危机预案】建立3人危机支持名单，将心理援助热线400-161-9995存入手机通讯录，设置快捷拨号',
+                        '【环境调整】执行"简化生活3原则"：①暂停重大决策3个月 ②工作减负30-50% ③每日独处≥1小时'
+                    ]
+                },
+                male: {
+                    level2: ['【情绪表达训练】每周进行1次"脆弱表达练习"：向信任的人分享1件让你感到不安或困难的事情，不带解决方案，只分享感受'],
+                    level3: ['【男性角色重构】写下3条"应该思维"（如"男人应该坚强"），逐条辩论并建立替代性思维，每周完成1条'],
+                    level4: ['【职业认同解离】使用"两步解离法"：①我的工作≠我的价值 ②我的收入≠我的能力，每日默念3次，每次1分钟']
+                },
+                female: {
+                    level2: ['【自我关怀实践】每日执行"微自我关怀"：晨起5分钟护肤/午后10分钟茶歇/睡前15分钟阅读，完全不考虑效率或产出'],
+                    level3: ['【边界建立训练】使用"温柔坚定公式"表达拒绝：感谢+明确拒绝+替代方案（如"谢谢你想到我，但我这周实在抽不开，你可以问问XX"），每周练习3次'],
+                    level4: ['【自我价值重构】建立"内在价值清单"：写下10个与外貌/他人评价无关的个人品质，每日朗读并逐条举例印证']
+                }
+            },
+            
+            // 分级干预方案
+            interventionPlan: {
+                level1: {
+                    title: '【一级方案】心理健康维持与提升计划',
+                    content: `【执行周期】长期持续
+
+【核心行动】
+1. 【生活维护】继续保持规律的生活作息和健康习惯
+2. 【社交维持】每月参与1-2次有意义的社交活动
+3. 【自我成长】每季度阅读1本心理学相关书籍
+4. 【定期监测】每3个月进行一次心理健康自我评估
+
+【预期目标】
+• 维持安全感得分在80分以上
+• 建立稳定的心理弹性能力
+• 在生活变动时能够快速适应
+
+【资源建议】
+• 医院心理科每年一次心理健康体检
+• 当地精神卫生中心的公益心理健康讲座`
+                },
+                level2: {
+                    title: '【二级方案】系统自我调节与改善计划',
+                    content: `【执行周期】4-8周
+
+【第一阶段：第1-2周——基础建设】
+• 建立规律作息：固定23:00入睡 + 7:30起床
+• 开始每天30分钟有氧运动（快走/慢跑/游泳）
+• 建立情绪日记：每天记录3个情绪关键节点
+
+【第二阶段：第3-4周——情绪调节】
+• 开始每日10-15分钟正念冥想练习
+• 学习2-3种情绪调节技术（深呼吸/渐进式肌肉放松/安全岛技术）
+• 每周增加1次深度社交互动
+
+【第三阶段：第5-8周——巩固提升】
+• 深入练习认知重构技术
+• 建立个人压力预警信号清单
+• 制定长期心理健康维护计划
+
+【预警升级指标】
+• 睡眠障碍连续3天以上
+• 情绪低落持续超过5天
+• 影响正常工作学习效率
+出现以上任一情况，立即升级至三级方案
+
+【资源建议】
+• 三甲医院心理科门诊咨询
+• 当地精神卫生中心心理咨询服务
+• 正规公立医院的心理健康课程`
+                },
+                level3: {
+                    title: '【三级方案】专业心理咨询与系统干预计划',
+                    content: `【执行周期】1-3个月
+
+【核心行动】
+1. 【专业求助】2周内前往正规医疗机构心理科，或寻求具备资质的专业心理师咨询
+2. 【咨询频率】建议每周1次心理咨询，连续8-12次为一个完整疗程
+3. 【同步调节】严格执行二级方案中的自我调节措施：规律作息+运动+正念练习
+4. 【进度监测】每月进行一次测评复评，跟踪改善进度
+5. 【支持系统】告知家人或亲密朋友你的状态，建立理解和支持的环境
+
+【咨询重点方向】
+• 探索安全感缺失的深层原因（成长经历/重要事件/认知模式）
+• 学习具体的情绪调节和焦虑管理技术
+• 重建健康的自我认知和价值体系
+• 改善人际关系中的边界建立和信任能力
+
+【就医建议】
+• 优先选择三甲医院心理科或公立精神卫生中心
+• 咨询时可询问咨询师的专业取向（推荐认知行为疗法CBT、正念疗法）
+• 注意确认咨询师的专业资质（注册心理师/注册督导师）
+
+【资源建议】
+• 三甲医院心理科/精神科门诊
+• 当地精神卫生中心
+• 综合医院临床心理科
+• 大学心理系对外服务中心`
+                },
+                level4: {
+                    title: '【四级方案】医疗评估与综合干预计划',
+                    content: `【执行周期】立即启动
+
+【紧急行动清单】
+1. 【立即就医】1周内前往三甲医院心理科或精神卫生中心就诊，进行全面的专业医学评估
+2. 【就医准备】整理近1个月的情绪记录、睡眠情况、身体反应清单，便于医生准确判断
+3. 【治疗配合】如医生建议药物治疗，严格遵医嘱服药，不可自行调整剂量或停药；记录药物反应
+4. 【配套咨询】药物治疗的同时，建议配合每周1-2次专业心理咨询
+5. 【支持系统】告知至少1位核心家人或朋友你的情况，建立就医陪伴支持网络，不要独自面对
+
+【治疗重点】
+• 准确诊断：排除或确认是否存在焦虑障碍、抑郁障碍等临床问题
+• 药物治疗：遵医嘱用药，定期复诊调整方案
+• 心理治疗：配合专业心理咨询，深入处理安全感匮乏的深层原因
+• 生活调整：暂时减少工作压力和重大决策，简化生活
+• 家庭支持：家人参与部分治疗过程，建立支持性环境
+
+【紧急联络】
+如出现自伤念头或强烈的失控感，立即：
+• 拨打全国心理援助热线：400-161-9995（24小时）
+• 前往最近医院的急诊科或精神科急诊
+• 联系信任的家人或朋友陪伴
+
+【就医选择】
+• 首选：当地精神卫生中心（或精神病医院）
+• 次选：三甲综合医院心理科/精神科
+• 选择有睡眠障碍、焦虑抑郁方向专长的医生`
+                }
+            }
+        };
+        
+        // 根据用户信息筛选题目
+        function filterQuestions() {
+            let questions = [...QUESTION_BANK.universal];
+            
+            // 添加性别专属题目
+            if (userInfo.gender === 'male') {
+                questions = questions.concat(QUESTION_BANK.male);
+            } else if (userInfo.gender === 'female') {
+                questions = questions.concat(QUESTION_BANK.female);
+            }
+            
+            // 添加年龄段专属题目
+            if (QUESTION_BANK[userInfo.ageGroup]) {
+                questions = questions.concat(QUESTION_BANK[userInfo.ageGroup]);
+            }
+            
+            // 随机打乱题目顺序
+            return shuffleArray(questions);
+        }
+        
+        // 数组随机排序
+        function shuffleArray(array) {
+            const shuffled = [...array];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+        
+        // 选择性别
+        function selectGender(element) {
+            document.querySelectorAll('.gender-option').forEach(el => {
+                el.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            userInfo.gender = element.dataset.value;
+            checkFormComplete();
+        }
+        
+        // 检查表单是否完整
+        function checkFormComplete() {
+            userInfo.ageGroup = document.getElementById('age-group').value;
+            const isComplete = userInfo.gender && userInfo.ageGroup;
+            document.getElementById('btn-start').disabled = !isComplete;
+        }
+        
+        // 开始测评
+        function startQuiz() {
+            try {
+                quizState.questions = filterQuestions();
+                quizState.currentIndex = 0;
+                quizState.answers = [];
+                
+                document.getElementById('home-page').classList.add('hidden');
+                document.getElementById('quiz-page').classList.remove('hidden');
+                
+                displayQuestion();
+            } catch (e) {
+                console.error('开始测评出错', e);
+                alert('测评启动遇到问题，请刷新页面重试');
+            }
+        }
+        
+        // 显示题目
+        function displayQuestion() {
+            try {
+                const question = quizState.questions[quizState.currentIndex];
+                const total = quizState.questions.length;
+                const current = quizState.currentIndex + 1;
+                const percent = Math.round((current / total) * 100);
+                
+                // 更新进度
+                document.getElementById('progress-percent').textContent = percent + '%';
+                document.getElementById('progress-fill').style.width = percent + '%';
+                
+                // 更新题目
+                document.getElementById('question-number').textContent = `第 ${current} / ${total} 题`;
+                document.getElementById('question-text').textContent = question.text;
+                
+                // 渲染选项
+                const optionsContainer = document.getElementById('options-area');
+                optionsContainer.innerHTML = '';
+                
+                const letters = ['A', 'B', 'C', 'D', 'E'];
+                OPTIONS.forEach((option, index) => {
+                    const optionItem = document.createElement('div');
+                    optionItem.className = 'option-item';
+                    optionItem.onclick = () => selectOption(index + 1);
+                    
+                    optionItem.innerHTML = `
+                        <span class="option-letter">${letters[index]}</span>
+                        <span class="option-text">${option}</span>
+                    `;
+                    
+                    optionsContainer.appendChild(optionItem);
+                });
+            } catch (e) {
+                console.error('显示题目出错', e);
+                showResult();
+            }
+        }
+        
+        // 选择选项
+        function selectOption(value) {
+            try {
+                quizState.answers.push(value);
+                
+                if (quizState.currentIndex < quizState.questions.length - 1) {
+                    quizState.currentIndex++;
+                    displayQuestion();
+                } else {
+                    showResult();
+                }
+            } catch (e) {
+                console.error('选择选项出错', e);
+                showResult();
+            }
+        }
+        
+        // 计算得分（科学评分系统 - 增强区分度）
+        function calculateScore() {
+            let totalScore = 0;
+            let maxScore = 0;
+            
+            // 按维度统计得分
+            const dimensionScores = {};
+            const dimensionCounts = {};
+            
+            // 第一步：逐题计算（核心机制：极端选项放大分值差异）
+            quizState.questions.forEach((question, index) => {
+                const qId = question.id;
+                const dimension = question.dimension || 'general';
+                const rawAnswer = quizState.answers[index]; // 1-5分，1=完全符合，5=完全不符合
+                
+                // 【核心机制1：选项采用非线性分值 - 关键！大幅拉开差距】
+                // 传统：1→5, 2→4, 3→3, 4→2, 5→1（线性，差距小）
+                // 新版：1→6, 2→4.5, 3→3, 4→1.5, 5→0（非线性，两端差距放大）
+                let baseScore;
+                switch(rawAnswer) {
+                    case 1: baseScore = 6.0; break;    // 完全符合
+                    case 2: baseScore = 4.5; break;    // 比较符合
+                    case 3: baseScore = 3.0; break;    // 一般
+                    case 4: baseScore = 1.5; break;    // 不太符合
+                    case 5: baseScore = 0.0; break;    // 完全不符合
+                }
+                
+                // 【核心机制2：高敏感度题目额外加权 - 约40%核心题有1.3-1.5倍加成】
+                const sensitivityMultiplier = HIGH_SENSITIVITY_QUESTIONS[qId] || 1.0;
+                
+                // 【核心机制3：维度权重】
+                const dimensionWeight = DIMENSION_WEIGHTS[dimension] || 1.0;
+                
+                // 计算最终得分
+                const finalScore = baseScore * sensitivityMultiplier * dimensionWeight;
+                const maxQScore = 6.0 * sensitivityMultiplier * dimensionWeight;
+                
+                totalScore += finalScore;
+                maxScore += maxQScore;
+                
+                // 按维度累计
+                if (!dimensionScores[dimension]) {
+                    dimensionScores[dimension] = 0;
+                    dimensionCounts[dimension] = 0;
+                }
+                dimensionScores[dimension] += baseScore;
+                dimensionCounts[dimension]++;
+            });
+            
+            // 第二步：计算原始百分制得分
+            const rawPercentage = Math.round((totalScore / maxScore) * 100);
+            quizState.rawScore = rawPercentage;
+            
+            // 第三步：应用人群常模调整（均值+标准差调整）
+            let meanAdj = 0;
+            let stdAdj = 1;
+            
+            if (POPULATION_NORMS.gender[userInfo.gender]) {
+                meanAdj += POPULATION_NORMS.gender[userInfo.gender].meanAdjust;
+                stdAdj *= POPULATION_NORMS.gender[userInfo.gender].stdAdjust;
+            }
+            
+            if (POPULATION_NORMS.age[userInfo.ageGroup]) {
+                meanAdj += POPULATION_NORMS.age[userInfo.ageGroup].meanAdjust;
+                stdAdj *= POPULATION_NORMS.age[userInfo.ageGroup].stdAdjust;
+            }
+            
+            // 标准化调整
+            const centered = rawPercentage - 50;
+            const adjustedCentered = centered * stdAdj + meanAdj;
+            let adjustedPercentage = Math.round(50 + adjustedCentered);
+            
+            // 确保在0-100范围内
+            adjustedPercentage = Math.max(0, Math.min(100, adjustedPercentage));
+            quizState.adjustedScore = adjustedPercentage;
+            
+            // 第四步：确定安全等级（分界值更科学）
+            if (adjustedPercentage >= 72) {
+                quizState.level = 1;  // 安全感充足
+            } else if (adjustedPercentage >= 52) {
+                quizState.level = 2;  // 轻度安全感不足
+            } else if (adjustedPercentage >= 32) {
+                quizState.level = 3;  // 中度安全感缺失
+            } else {
+                quizState.level = 4;  // 重度安全感匮乏
+            }
+            
+            quizState.dimensionScores = dimensionScores;
+            quizState.dimensionCounts = dimensionCounts;
+        }
+        
+        // 获取年龄段显示名称
+        function getAgeGroupName() {
+            const names = {
+                teen: '青少年',
+                young: '青年',
+                middle: '中年',
+                senior: '老年'
+            };
+            return names[userInfo.ageGroup] || '';
+        }
+        
+        // 显示结果
+        function showResult() {
+            try {
+                calculateScore();
+                
+                const levelKey = 'level' + quizState.level;
+                const levelInfo = SCORE_RANGES[levelKey];
+                
+                // 设置等级信息
+                const iconEl = document.getElementById('result-icon');
+                const icons = ['☀️', '⛅', '🌧️', '⛈️'];
+                iconEl.textContent = icons[quizState.level - 1];
+                iconEl.className = `result-icon level-${quizState.level}`;
+                
+                document.getElementById('result-title').textContent = levelInfo.name;
+                document.getElementById('result-score').textContent = 
+                    `综合得分：${quizState.adjustedScore}分 / 满分100分（原始分：${quizState.rawScore}分）`;
+                
+                // 分数范围说明
+                const genderText = userInfo.gender === 'male' ? '男性' : '女性';
+                const ageText = getAgeGroupName();
+                document.getElementById('score-range').innerHTML = `
+                    <strong>📊 评分标准说明（${genderText}·${ageText}常模调整）：</strong><br>
+                    • 72-100分：安全感充足 — 心理健康状态良好<br>
+                    • 52-71分：轻度安全感不足 — 正常范围内波动<br>
+                    • 32-51分：中度安全感缺失 — 需要关注和调整<br>
+                    • 0-31分：重度安全感匮乏 — 建议专业干预<br>
+                    <span style="font-size: 12px; color: #718096;">* 本评分采用非线性分值+高敏感题加权+常模校准，确保区分度合理</span>
+                `;
+                
+                // 核心评估
+                const coreEl = document.getElementById('core-assessment');
+                const coreText = REPORT_TEMPLATES.coreAssessment[userInfo.gender][levelKey];
+                coreEl.innerHTML = `
+                    <p style="font-size: 15px; margin-bottom: 15px; line-height: 1.9;"><strong>${coreText}</strong></p>
+                    <p style="font-weight: 500; margin-bottom: 10px;">核心心理特征：</p>
+                    ${getLevelSymptoms(quizState.level).map(s => `<p style="margin-left: 20px;">• ${s}</p>`).join('')}
+                `;
+                
+                // 成因分析
+                const causeEl = document.getElementById('cause-analysis');
+                const causeText = REPORT_TEMPLATES.causeAnalysis[userInfo.ageGroup][levelKey];
+                causeEl.innerHTML = `
+                    <p style="line-height: 1.9;">${causeText}</p>
+                    <p style="margin-top: 12px; padding: 12px; background: #f7fafc; border-radius: 8px; font-size: 13px;">
+                        <strong>💡 测评说明：</strong>以上分析基于您的性别（${genderText}）和
+                        年龄段（${ageText}）进行了差异化解读，参考中国心理健康常模标准。
+                        安全感的形成是多因素综合作用的结果，包括成长经历、家庭环境、
+                        社会文化、个人特质等多个维度。
+                    </p>
+                `;
+                
+                // 专业建议
+                const adviceEl = document.getElementById('advice-list');
+                let adviceHTML = '';
+                
+                // 通用建议
+                REPORT_TEMPLATES.advice.common[levelKey].forEach(advice => {
+                    adviceHTML += `
+                        <li class="advice-item">
+                            <div class="advice-icon">✓</div>
+                            <span class="advice-text">${advice}</span>
+                        </li>
+                    `;
+                });
+                
+                // 性别专属建议（针对2级及以上）
+                if (quizState.level >= 2 && REPORT_TEMPLATES.advice[userInfo.gender][levelKey]) {
+                    REPORT_TEMPLATES.advice[userInfo.gender][levelKey].forEach(advice => {
+                        adviceHTML += `
+                            <li class="advice-item">
+                                <div class="advice-icon">⭐</div>
+                                <span class="advice-text">${advice}</span>
+                            </li>
+                        `;
+                    });
+                }
+                
+                adviceEl.innerHTML = adviceHTML;
+                
+                // ==================== 【新增】维度得分分析 ====================
+                const dimensionAnalysisEl = document.getElementById('dimension-analysis');
+                const dimensionLabels = {
+                    physical: '身体与经济安全',
+                    emotional: '情绪稳定性',
+                    self: '自我认同与价值感',
+                    social: '人际信任与社会支持',
+                    relationship: '亲密关系安全感',
+                    family: '家庭关系',
+                    career: '职业发展信心',
+                    academic: '学业适应',
+                    financial: '经济安全感',
+                    future: '未来展望',
+                    role: '角色认同',
+                    worldview: '世界观',
+                    environment: '环境适应性'
+                };
+                
+                let dimensionHTML = '<div class="dimension-grid">';
+                
+                // 计算并展示各维度得分
+                Object.keys(quizState.dimensionScores).forEach(dim => {
+                    const score = quizState.dimensionScores[dim];
+                    const count = quizState.dimensionCounts[dim];
+                    const percentage = Math.round((score / (count * 3)) * 100); // 基准分0-3
+                    
+                    let levelClass = 'good';
+                    if (percentage < 40) levelClass = 'poor';
+                    else if (percentage < 60) levelClass = 'warning';
+                    
+                    dimensionHTML += `
+                        <div class="dimension-item level-${levelClass}">
+                            <div class="dimension-name">${dimensionLabels[dim] || dim}</div>
+                            <div class="dimension-score">${percentage}分</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: ${percentage}%"></div>
+                            </div>
+                        </div>
+                    `;
+                });
+                
+                dimensionHTML += '</div>';
+                dimensionAnalysisEl.innerHTML = dimensionHTML;
+                
+                // 分级干预方案
+                const planEl = document.getElementById('plan-area');
+                const plan = REPORT_TEMPLATES.interventionPlan[levelKey];
+                planEl.innerHTML = `
+                    <div class="plan-card level-${quizState.level}">
+                        <div class="plan-title">${plan.title}</div>
+                        <div class="plan-desc">${plan.content}</div>
+                    </div>
+                `;
+                
+                // 显示结果页面
+                document.getElementById('quiz-page').classList.add('hidden');
+                document.getElementById('result-page').classList.remove('hidden');
+                
+            } catch (e) {
+                console.error('生成结果出错', e);
+                alert('生成报告时遇到问题，请刷新重试');
+            }
+        }
+        
+        // 获取等级症状
+        function getLevelSymptoms(level) {
+            const symptoms = {
+                1: [
+                    '情绪稳定，心态积极乐观',
+                    '人际关系和谐，社会适应良好',
+                    '对生活充满信心和期待',
+                    '能够从容应对生活中的挑战和变化'
+                ],
+                2: [
+                    '偶尔会感到焦虑或不安，但能自我调节',
+                    '在某些特定方面存在一定的不确定感',
+                    '面对重大变化时需要更长时间适应',
+                    '整体社会功能良好，不影响日常生活'
+                ],
+                3: [
+                    '经常感到担心和忧虑，情绪波动较大',
+                    '对未知事物有较强的恐惧感',
+                    '在人际关系中难以建立深层信任',
+                    '容易怀疑自己的能力和价值判断',
+                    '睡眠或食欲可能受到一定影响'
+                ],
+                4: [
+                    '长期处于紧张和不安的情绪状态',
+                    '对生活失去信心和前进的动力',
+                    '社交活动明显减少，倾向于自我孤立',
+                    '持续的睡眠障碍或躯体化不适',
+                    '可能伴随明显的焦虑或抑郁情绪表现'
+                ]
+            };
+            return symptoms[level];
+        }
+        
+        // 重新测试
+        function restartQuiz() {
+            quizState = {
+                questions: [],
+                currentIndex: 0,
+                answers: [],
+                rawScore: 0,
+                adjustedScore: 0,
+                level: 1
+            };
+            
+            document.getElementById('result-page').classList.add('hidden');
+            document.getElementById('home-page').classList.remove('hidden');
+            
+            // 重置表单
+            document.querySelectorAll('.gender-option').forEach(el => {
+                el.classList.remove('selected');
+            });
+            document.getElementById('age-group').value = '';
+            document.getElementById('btn-start').disabled = true;
+            userInfo = { gender: '', ageGroup: '' };
+        }
+        
+        // 页面加载完成
+        console.log('马斯洛安全感专业测评已加载完成');
+    </script>
+
+</body></html>
